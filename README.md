@@ -1,2 +1,2 @@
 # Cashin
-Financial Tracker App for people of all tax brackets
+Gamified Financial Learning For People Of All Tax Brackets
